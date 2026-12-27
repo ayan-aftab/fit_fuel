@@ -1,0 +1,55 @@
+const T = {
+    en: {
+        app: 'FitFuel', tag: 'Body, weight and food companion', home: 'Home', diet: 'Diet', workout: 'Workout', progress: 'Progress', plan: 'Plan', settings: 'Settings',
+        hello: 'Hello, {n}', today: 'Today', kcal: 'kcal', protein: 'Protein', carb: 'Carbs', fat: 'Fat', water: 'Water', glasses: '{a} of {b} glasses', weight: 'Weight', streak: 'Streak', days: '{n} days',
+        nextRem: 'Next reminder', noRem: 'No reminders on', inT: 'in {h}h {m}m', startWorkout: 'Start workout', restDay: 'Rest day', workoutDone: 'Workout done today', todayPlan: "Today's workout",
+        about: 'About you', age: 'Age', sex: 'Sex', male: 'Male', female: 'Female', height: 'Height (cm)', weightKg: 'Current weight (kg)', activity: 'Activity level', act1: 'Mostly sitting', act2: 'Light activity', act3: 'Moderate', act4: 'Very active',
+        level: 'Fitness level', beginner: 'Beginner', intermediate: 'Intermediate', advanced: 'Advanced', goalTitle: 'How much do you want to lose or gain?', goalWeight: 'Goal weight', weeks: 'In how many weeks',
+        vSame: 'You chose to maintain your weight. Your plan is set to maintenance calories.', vGain: 'You want to gain {k} kg ({r} kg per week). {s}', vGainOk: 'That is a steady, realistic pace.', vGainFast: 'That is quite fast. Consider a longer timeline.',
+        vOk: 'Yes, you can lose {k} kg in {w} weeks. That is {r} kg per week, which is a safe pace.', vMid: 'Losing {k} kg in {w} weeks ({r} kg per week) is ambitious. A safer goal is about {s} kg, or extend to {e} weeks.', vBad: 'Losing {k} kg in {w} weeks ({r} kg per week) is too fast and risky. A safer goal is about {s} kg, or extend to {e} weeks.',
+        numbers: 'Your daily numbers', target: 'Daily calories', bmi: 'BMI', bmiUnder: 'Underweight', bmiOk: 'Healthy', bmiOver: 'Overweight', bmiObese: 'Obese',
+        planNote: 'These are estimates. Talk to a doctor or dietitian if you have a health condition, are pregnant, or are under 18.',
+        reminders: 'Reminders', rWorkout: 'Workout', rWater: 'Drink water', rMeal: 'Meal', rWeigh: 'Weigh-in',
+        eaten: 'Eaten', remaining: '{n} kcal left', over: '{n} kcal over', loggedFood: "Today's food", nothingLogged: 'Nothing logged yet. Tap a food below.', addFood: 'Tap to add a serving', suggested: 'Suggested desi plan', approx: 'Calories are approximate.',
+        breakfast: 'Breakfast', lunch: 'Lunch', dinner: 'Dinner', snack: 'Snack',
+        sets: '{s} sets × {r}', secs: '{n} sec', mins: '{n} min', exCount: '{n} exercises', start: 'Start', next: 'Next', doneEx: 'Done', skip: 'Skip', rest: 'Rest', restSub: 'Get ready for the next exercise', finish: 'Finish', great: 'Great workout!', greatSub: '{n} exercises, about {m} minutes.',
+        logWeight: 'Log today\'s weight', save: 'Save', chartNeed: 'Log at least 2 weights to see your chart.', lost: '{n} kg lost since you started', gained: '{n} kg gained since you started', noChange: 'No change yet', toGoal: '{n} kg to your goal', weekWorkouts: 'Workouts this week',
+        welcomeTitle: 'Welcome to FitFuel', welcomeText: 'Choose a username. Your name and data are saved to your account, so they stay after you refresh.', yourName: 'Your name', cont: 'Continue',
+        installTitle: 'Install FitFuel', installText: 'Add the app to your phone or computer for faster access and reliable reminders.', install: 'Install app', later: 'Maybe later',
+        iosHelp: 'On iPhone or iPad: tap the Share button, then "Add to Home Screen".', deskHelp: 'On a computer: use the install icon in the address bar, or the browser menu > Install.',
+        language: 'Language', theme: 'Theme', light: 'Light', dark: 'Dark', auto: 'Auto', notifications: 'Notifications', enableNotif: 'Enable notifications', notifOn: 'Notifications are on', notifBlocked: 'Blocked in browser settings',
+        sync: 'Sync', cloud: 'Cloud sync active', syncing: 'Syncing...', offline: 'Offline, will sync later', privacy: 'Privacy', privacyText: 'Your data is private to your account and protected by row-level security.', exportData: 'Export my data',
+        safetyTitle: 'Health note', safetyText: 'FitFuel gives general fitness and nutrition guidance, not medical advice. Check with a doctor before starting a new diet or exercise program, especially if you have a health condition, are pregnant, or are under 18.',
+        alarmDone: 'Done', alarmLater: 'Later', aWorkout: 'Time to work out. Your session is ready.', aWater: 'Drink a glass of water.', aMeal: 'Mealtime. Log your meal.', aWeigh: 'Log your weight to track progress.',
+        eName: 'Please enter a name.', eNum: 'Please enter a valid number.', synced: 'Saved', close: 'Close', cancel: 'Cancel', del: 'Delete', setupGoal: 'Set your goal first',
+        d0: 'Mon', d1: 'Tue', d2: 'Wed', d3: 'Thu', d4: 'Fri', d5: 'Sat', d6: 'Sun', upper: 'Upper body', lower: 'Lower body', cardio: 'Cardio', core: 'Core', full: 'Full body', active: 'Active day', rest: 'Rest day'
+    },
+    ur: {
+        app: 'فٹ فیول', tag: 'جسم، وزن اور خوراک کا ساتھی', home: 'ہوم', diet: 'خوراک', workout: 'ورزش', progress: 'پیش رفت', plan: 'منصوبہ', settings: 'سیٹنگز',
+        hello: 'السلام علیکم، {n}', today: 'آج', kcal: 'کیلوریز', protein: 'پروٹین', carb: 'کاربس', fat: 'چکنائی', water: 'پانی', glasses: '{b} میں سے {a} گلاس', weight: 'وزن', streak: 'مسلسل دن', days: '{n} دن',
+        nextRem: 'اگلی یاد دہانی', noRem: 'کوئی یاد دہانی آن نہیں', inT: '{h} گھنٹے {m} منٹ میں', startWorkout: 'ورزش شروع کریں', restDay: 'آرام کا دن', workoutDone: 'آج کی ورزش مکمل', todayPlan: 'آج کی ورزش',
+        about: 'آپ کے بارے میں', age: 'عمر', sex: 'جنس', male: 'مرد', female: 'عورت', height: 'قد (سینٹی میٹر)', weightKg: 'موجودہ وزن (کلو)', activity: 'سرگرمی کی سطح', act1: 'زیادہ تر بیٹھنا', act2: 'ہلکی سرگرمی', act3: 'درمیانی', act4: 'بہت متحرک',
+        level: 'فٹنس کی سطح', beginner: 'مبتدی', intermediate: 'درمیانی', advanced: 'ماہر', goalTitle: 'آپ کتنا وزن کم یا زیادہ کرنا چاہتے ہیں؟', goalWeight: 'مطلوبہ وزن', weeks: 'کتنے ہفتوں میں',
+        vSame: 'آپ نے وزن برقرار رکھنے کا انتخاب کیا ہے۔ منصوبہ مینٹیننس کیلوریز پر بنایا گیا ہے۔', vGain: 'آپ {k} کلو بڑھانا چاہتے ہیں (ہفتے میں {r} کلو)۔ {s}', vGainOk: 'یہ مستقل اور حقیقت پسندانہ رفتار ہے۔', vGainFast: 'یہ کافی تیز ہے۔ مدت بڑھانے پر غور کریں۔',
+        vOk: 'جی ہاں، آپ {w} ہفتوں میں {k} کلو کم کر سکتے ہیں۔ یہ ہفتے میں {r} کلو ہے، جو محفوظ رفتار ہے۔', vMid: '{w} ہفتوں میں {k} کلو (ہفتے میں {r} کلو) کم کرنا مشکل ہے۔ محفوظ ہدف تقریباً {s} کلو ہے، یا مدت {e} ہفتے کر لیں۔', vBad: '{w} ہفتوں میں {k} کلو (ہفتے میں {r} کلو) کم کرنا بہت تیز اور خطرناک ہے۔ محفوظ ہدف تقریباً {s} کلو ہے، یا مدت {e} ہفتے کر لیں۔',
+        numbers: 'آپ کے روزانہ کے اعداد', target: 'روزانہ کیلوریز', bmi: 'بی ایم آئی', bmiUnder: 'کم وزن', bmiOk: 'صحت مند', bmiOver: 'زیادہ وزن', bmiObese: 'موٹاپا',
+        planNote: 'یہ صرف اندازے ہیں۔ کوئی بیماری ہو، حمل ہو یا عمر 18 سال سے کم ہو تو ڈاکٹر یا ماہر غذائیت سے مشورہ کریں۔',
+        reminders: 'یاد دہانیاں', rWorkout: 'ورزش', rWater: 'پانی پئیں', rMeal: 'کھانا', rWeigh: 'وزن چیک',
+        eaten: 'کھایا', remaining: '{n} کیلوریز باقی', over: '{n} کیلوریز زیادہ', loggedFood: 'آج کا کھانا', nothingLogged: 'ابھی کچھ درج نہیں۔ نیچے کسی کھانے پر ٹیپ کریں۔', addFood: 'ایک حصہ شامل کرنے کے لیے ٹیپ کریں', suggested: 'تجویز کردہ دیسی پلان', approx: 'کیلوریز تقریباً ہیں۔',
+        breakfast: 'ناشتہ', lunch: 'دوپہر کا کھانا', dinner: 'رات کا کھانا', snack: 'ہلکا کھانا',
+        sets: '{s} سیٹ × {r}', secs: '{n} سیکنڈ', mins: '{n} منٹ', exCount: '{n} ورزشیں', start: 'شروع', next: 'اگلی', doneEx: 'ہو گئی', skip: 'چھوڑیں', rest: 'آرام', restSub: 'اگلی ورزش کے لیے تیار ہوں', finish: 'مکمل', great: 'شاندار ورزش!', greatSub: '{n} ورزشیں، تقریباً {m} منٹ۔',
+        logWeight: 'آج کا وزن درج کریں', save: 'محفوظ کریں', chartNeed: 'چارٹ کے لیے کم از کم 2 وزن درج کریں۔', lost: 'شروع سے اب تک {n} کلو کم', gained: 'شروع سے اب تک {n} کلو زیادہ', noChange: 'ابھی کوئی تبدیلی نہیں', toGoal: 'ہدف تک {n} کلو باقی', weekWorkouts: 'اس ہفتے کی ورزشیں',
+        welcomeTitle: 'فٹ فیول میں خوش آمدید', welcomeText: 'اپنا یوزر نیم منتخب کریں۔ آپ کا نام اور ڈیٹا آپ کے اکاؤنٹ میں محفوظ ہوتا ہے، ریفریش کرنے پر بھی نہیں جاتا۔', yourName: 'آپ کا نام', cont: 'آگے بڑھیں',
+        installTitle: 'فٹ فیول انسٹال کریں', installText: 'فون یا کمپیوٹر پر ایپ شامل کریں تاکہ تیزی سے کھلے اور یاد دہانیاں قابل اعتماد رہیں۔', install: 'ایپ انسٹال کریں', later: 'بعد میں',
+        iosHelp: 'آئی فون یا آئی پیڈ پر: شیئر بٹن دبائیں، پھر "Add to Home Screen" چنیں۔', deskHelp: 'کمپیوٹر پر: ایڈریس بار میں انسٹال کا آئیکن، یا براؤزر مینو > Install استعمال کریں۔',
+        language: 'زبان', theme: 'تھیم', light: 'روشن', dark: 'تاریک', auto: 'خودکار', notifications: 'نوٹیفکیشنز', enableNotif: 'نوٹیفکیشنز آن کریں', notifOn: 'نوٹیفکیشنز آن ہیں', notifBlocked: 'براؤزر کی سیٹنگز میں بند ہیں',
+        sync: 'سنک', cloud: 'کلاؤڈ سنک فعال ہے', syncing: 'سنک ہو رہا ہے...', offline: 'آف لائن، بعد میں سنک ہوگا', privacy: 'رازداری', privacyText: 'آپ کا ڈیٹا آپ کے اکاؤنٹ تک محدود اور ایکسیس رولز سے محفوظ ہے۔', exportData: 'میرا ڈیٹا ایکسپورٹ کریں',
+        safetyTitle: 'صحت کا نوٹ', safetyText: 'فٹ فیول عمومی فٹنس اور غذائیت کی رہنمائی دیتا ہے، طبی مشورہ نہیں۔ نئی خوراک یا ورزش شروع کرنے سے پہلے ڈاکٹر سے پوچھیں، خاص طور پر کوئی بیماری ہو، حمل ہو یا عمر 18 سال سے کم ہو۔',
+        alarmDone: 'ہو گیا', alarmLater: 'بعد میں', aWorkout: 'ورزش کا وقت ہو گیا۔ آپ کا سیشن تیار ہے۔', aWater: 'ایک گلاس پانی پئیں۔', aMeal: 'کھانے کا وقت۔ اپنا کھانا درج کریں۔', aWeigh: 'پیش رفت کے لیے اپنا وزن درج کریں۔',
+        eName: 'براہ کرم نام لکھیں۔', eNum: 'براہ کرم درست عدد لکھیں۔', synced: 'محفوظ ہو گیا', close: 'بند کریں', cancel: 'منسوخ', del: 'حذف کریں', setupGoal: 'پہلے اپنا ہدف طے کریں',
+        d0: 'پیر', d1: 'منگل', d2: 'بدھ', d3: 'جمعرات', d4: 'جمعہ', d5: 'ہفتہ', d6: 'اتوار', upper: 'اوپری جسم', lower: 'نچلا جسم', cardio: 'کارڈیو', core: 'کور', full: 'پورا جسم', active: 'متحرک دن', rest: 'آرام کا دن'
+    }
+}
+let LANG = 'en'
+const t = (k, v) => { let s = (T[LANG] && T[LANG][k]) || T.en[k] || k; if (v) for (const x in v) s = s.split('{' + x + '}').join(v[x]); return s }
+const setLang = l => { LANG = l === 'ur' ? 'ur' : 'en'; document.documentElement.lang = LANG === 'ur' ? 'ur' : 'en-US'; document.documentElement.dir = LANG === 'ur' ? 'rtl' : 'ltr' }
